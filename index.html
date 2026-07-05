@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestro Libro de Amor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+  <h1>Nuestro <span>Libro de Amor</span></h1>
+
+  <div class="book-wrap">
+    <div class="book" id="book">
+
+      <!-- 0. PORTADA -->
+      <section class="page wine cover" data-page="0">
+        <div class="page-inner cover">
+          <div class="frame">
+            <svg class="heart-big" viewBox="0 0 32 29" fill="#c6a25a"><path d="M16 29 2.4 16.6C-1 13.3-.7 7.7 3 4.8 6 2.4 10.2 3 12.7 5.8L16 9.5l3.3-3.7C21.8 3 26 2.4 29 4.8c3.7 2.9 4 8.5.6 11.8L16 29z"/></svg>
+            <h2>Para Ti,<br>Mi Amor</h2>
+            <small>Un pequeño libro de poesía</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. POEMA: BÉCQUER -->
+      <section class="page cream" data-page="1">
+        <div class="page-inner">
+          <p class="eyebrow" style="color:var(--wine)">Poema</p>
+          <div class="poem" style="color:var(--ink)">
+            <p>—¿Qué es poesía?, dices, mientras clavas<br>
+            en mi pupila tu pupila azul.<br>
+            ¡Qué es poesía! ¿Y tú me lo preguntas?<br>
+            Poesía… eres tú.</p>
+            <p class="author" style="color:var(--wine)">Gustavo Adolfo Bécquer, Rima XXI</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. POEMA: RUBÉN DARÍO -->
+      <section class="page wine" data-page="2">
+        <div class="page-inner">
+          <p class="eyebrow">Poema</p>
+          <div class="poem">
+            <p>Amar, amar, amar, amar siempre, con todo<br>
+            el ser y con la tierra y con el cielo,<br>
+            con lo claro del sol y lo oscuro del lodo:<br>
+            amar por toda ciencia y amar por todo anhelo.</p>
+            <p>Y cuando la montaña de la vida<br>
+            nos sea dura y larga y alta y llena de abismos,<br>
+            amar la inmensidad que es de amor encendida<br>
+            ¡y arder en la fusión de nuestros pechos mismos!</p>
+            <p class="author" style="color:var(--cream)">Rubén Darío, Amo, amas</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. POEMA: SOR JUANA -->
+      <section class="page cream" data-page="3">
+        <div class="page-inner">
+          <p class="eyebrow" style="color:var(--wine)">Poema</p>
+          <div class="poem" style="color:var(--ink);font-size:13.5px;">
+            <p style="font-size:13.5px;">Detente, sombra de mi bien esquivo,<br>
+            imagen del hechizo que más quiero,<br>
+            bella ilusión por quien alegre muero,<br>
+            dulce ficción por quien penosa vivo.</p>
+            <p style="font-size:13.5px;">Si al imán de tus gracias atractivo<br>
+            sirve mi pecho de obediente acero,<br>
+            ¿para qué me enamoras lisonjero,<br>
+            si has de burlarme luego fugitivo?</p>
+            <p class="author" style="color:var(--wine)">Sor Juana Inés de la Cruz</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CARTA -->
+      <section class="page cream letter" data-page="4">
+        <div class="page-inner">
+          <p class="eyebrow" style="color:var(--wine)">Mi amor</p>
+          <p>Cada vez que pienso en ti, el mundo se vuelve un poco más cálido.
+          Las pequeñas cosas —cómo suena tu risa, la manera en que arrugas la nariz
+          cuando te concentras— se han convertido en mis favoritas.</p>
+          <p>Gracias por ser la calma en mis días de tormenta y la razón por la que
+          espero con ganas cada mañana.</p>
+          <p class="script" style="text-align:right;color:var(--wine);font-size:22px;margin-top:14px;">Te amo</p>
+        </div>
+      </section>
+
+      <!-- 5. CIERRE -->
+      <section class="page wine" data-page="5">
+        <div class="page-inner" style="align-items:center;justify-content:center;text-align:center;">
+          <p class="script" style="font-size:26px;margin:0 0 8px;">Te amo</p>
+          <p class="title-font" style="font-size:20px;letter-spacing:.04em;margin:0;">hasta la luna<br>y volver</p>
+        </div>
+      </section>
+
+      <!-- 6. CONTRAPORTADA -->
+      <section class="page wine cover" data-page="6">
+        <div class="page-inner cover">
+          <div class="frame" style="border-color:rgba(198,162,90,.5)">
+            <svg class="heart-big" viewBox="0 0 32 29" fill="#c6a25a"><path d="M16 29 2.4 16.6C-1 13.3-.7 7.7 3 4.8 6 2.4 10.2 3 12.7 5.8L16 9.5l3.3-3.7C21.8 3 26 2.4 29 4.8c3.7 2.9 4 8.5.6 11.8L16 29z"/></svg>
+            <small>Fin</small>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <div class="nav">
+    <button class="seal" id="prevBtn" aria-label="Página anterior">
+      <svg viewBox="0 0 24 24"><path d="M15 4 6 12l9 8 1.4-1.4L8.8 12l7.6-6.6z"/></svg>
+    </button>
+    <div class="dots" id="dots"></div>
+    <button class="seal" id="nextBtn" aria-label="Página siguiente">
+      <svg viewBox="0 0 24 24"><path d="M9 4 8 5.4 15.6 12 8 18.6 9 20l9-8z"/></svg>
+    </button>
+  </div>
+  <p class="hint">Toca los sellos para pasar la página</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
